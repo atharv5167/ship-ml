@@ -126,7 +126,8 @@ def main():
 
     X_train, X_test, y_train, y_test = split_data(X, y)
 
-    mlflow.set_experiment("Titanic_Survival_Prediction")
+    
+    mlflow.set_experiment("Titanic_Survival_Prediction_Docker")
 
     with mlflow.start_run():
 
